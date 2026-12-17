@@ -1,0 +1,20 @@
+Things in the code that affect your scores:
+
+1. sample_transcript.vtt gets indexed. It's generic RAG text.
+ My guess is that's why g009 ("where can a RAG chatbot go wrong") 
+ only got 0.42 precision.
+
+2. Re-ingesting with a new chunk size doesn't clear the old
+ chunks. They stay in the same transcripts collection, so any chunking comparison 
+ would run on a mixed index.
+
+3. nomic-embed-text expects prefixes: search_document:  before each
+ chunk and search_query:  before each query. Leaving them
+  out usually makes retrieval worse, so adding them is an easy improvement.
+
+4. g014 ("What is an eval suite?") scored 0 on both metrics, and
+ there's no way to tell why. The answer is clearly in Session 8. 
+ But reasons are off and the retrieved chunks aren't saved,
+  so you can't see what went wrong. Save the chunk IDs,
+   chunk text, reasons and run config with every result.
+    Looking at failures like this one is a big part of doing evals well.

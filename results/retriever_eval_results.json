@@ -1,0 +1,130 @@
+{
+  "judge_model": "groq/openai/gpt-oss-120b",
+  "n_results": 5,
+  "avg_precision": 0.8125,
+  "avg_recall": 0.9222222222222223,
+  "cases_scored": 15,
+  "cases_total": 15,
+  "cases": [
+    {
+      "id": "g001",
+      "query": "What is online eval and how is it different from offline eval?",
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g002",
+      "query": "faithfulness vs groundedness kya hota hai?",
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g003",
+      "query": "how do i know if my eval is reference based or reference free?",
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g004",
+      "query": "why can't we test llm apps the same way we test normal software?",
+      "precision": 0.8666666666666667,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g005",
+      "query": "why can't we just compare the generated sql query with the correct one character by character?",
+      "precision": 0.75,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g006",
+      "query": "if a model tops all the benchmarks, why wouldn't i just pick it for my project?",
+      "precision": 0.95,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g007",
+      "query": "what are the different ways an eval can actually be run?",
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g008",
+      "query": "can i just pick the top model from a leaderboard for my app?",
+      "precision": 0.8875,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g009",
+      "query": "where can a rag chatbot go wrong?",
+      "precision": 0.41666666666666663,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g010",
+      "query": "what exactly does recall at k tell me about my retriever?",
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g011",
+      "query": "What is the RAG triad?",
+      "precision": 0.7,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g012",
+      "query": "What is regression testing in LLM evaluation?",
+      "precision": 1.0,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g013",
+      "query": "Why does this course use DeepEval instead of RAGAS?",
+      "precision": 0.9166666666666666,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g014",
+      "query": "What is an eval suite?",
+      "precision": 0,
+      "recall": 0.0,
+      "precision_reason": null,
+      "recall_reason": null
+    },
+    {
+      "id": "g015",
+      "query": "Which metrics are used to evaluate the retriever?",
+      "precision": 0.7000000000000001,
+      "recall": 1.0,
+      "precision_reason": null,
+      "recall_reason": null
+    }
+  ]
+}
